@@ -1,0 +1,9 @@
+{
+  "name": "SONHAR ERP - Gestão para Construtoras",
+  "description": "Um ERP completo e inteligente para gestão financeira e de estoque focado em empresas de construção civil, com identidade visual verde e acesso restrito.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
